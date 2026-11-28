@@ -1,3 +1,9 @@
-# Visor 360° de la Habitación
+# Visor de Imágenes 360°
 
-Visor panorámico interactivo en 360° construido con WebGL (y respaldo en Canvas 2D), con arrastre suave con inercia, zoom, giro automático, brújula en vivo, puntos de interés 3D y pantalla completa.
+Visualizador interactivo de imágenes panorámicas 360° (equirectangulares) construido con WebGL (y respaldo en Canvas 2D).
+
+## Funciones
+- **Subir o arrastrar imágenes 360°:** Carga una o varias imágenes desde tu dispositivo, arrástralas al visor o pégalas con `Ctrl+V`.
+- **Galería en sesión:** Cambia rápidamente entre la imagen de ejemplo y las que vayas subiendo para compararlas.
+- **Navegación fluida:** Arrastra con el ratón o dedo (con inercia), haz zoom con la rueda o pellizco, o usa las flechas / `WASD`.
+- **Vistas rápidas y brújula:** Ángulos cardinales (`0°`, `90°`, `180°`, `270°`, `Techo`, `Piso`), giro automático y pantalla completa.
